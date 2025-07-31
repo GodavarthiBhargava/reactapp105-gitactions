@@ -7,7 +7,7 @@ function App() {
        <h1> GODAVARTHI BHARGAVA</h1>
 
       <p>This is a simple homepage deployed on GitHub Actions using Vite.</p>
-    </div>
+ <div className=""></div>    </div>
   );
 }
 
